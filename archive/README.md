@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 56 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 57 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 11 月
 
+- [11月29日 周日](2026/11-29.md) · 15 条｜AI 5 · 软件 3 · 科学 2 · 社会 2 · 金融 1 · 安全 1 · 其他 1  
+  [OpenAI 反诉苹果，指其窃取商业秘密](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)；[Drupal 核心漏洞已遭实际利用](https://www.drupal.org/sa-core-2026-019)；[研究发现人乳成分与乳腺功能及婴儿生长相关](https://www.science.org/doi/abs/10.1126/science.aee7240?af=R)
 - [11月28日 周六 晚间](2026/11-28-evening.md) · 6 条｜AI 2 · 社会 2 · 金融 1 · 软件 1  
   [沙特收紧 2030 愿景项目支出](https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html)；[Unkernel 将 Linux 内核编译为 Wasm](https://unkernel.dev)
 - [11月28日 周六](2026/11-28.md) · 15 条｜AI 4 · 软件 2 · 安全 2 · 科学 2 · 时政 2 · 社会 2 · 金融 1  
