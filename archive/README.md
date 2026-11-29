@@ -4,6 +4,8 @@
 
 ## 2026 年 11 月
 
+- [11月29日 周日 晚间](2026/11-29-evening.md) · 5 条｜时政 3 · 软件 2  
+  [媒体援引泄露统计称俄方战争死亡达 50 万人](https://en.zona.media/article/2026/11/23/rosstat_leaked)；[BugStage 发布，整合 Git 仓库浏览与论坛](https://bugstage.dev)
 - [11月29日 周日](2026/11-29.md) · 15 条｜AI 5 · 软件 3 · 科学 2 · 社会 2 · 金融 1 · 安全 1 · 其他 1  
   [OpenAI 反诉苹果，指其窃取商业秘密](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)；[Drupal 核心漏洞已遭实际利用](https://www.drupal.org/sa-core-2026-019)；[研究发现人乳成分与乳腺功能及婴儿生长相关](https://www.science.org/doi/abs/10.1126/science.aee7240?af=R)
 - [11月28日 周六 晚间](2026/11-28-evening.md) · 6 条｜AI 2 · 社会 2 · 金融 1 · 软件 1  
