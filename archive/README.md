@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 57 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 58 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 11 月
 
+- [11月30日 周一](2026/11-30.md) · 9 条｜时政 3 · AI 2 · 软件 2 · 金融 1 · 安全 1  
+  [菲律宾前总统杜特尔特因禁毒行动面临谋杀审判](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)；[研究人员用生成模型设计出具有指定功能的蛋白质](https://www.nature.com/articles/s42256-026-01330-9)；[据报 Gmail 将于 2027 年 1 月停用其他地址发信](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 - [11月29日 周日 晚间](2026/11-29-evening.md) · 5 条｜时政 3 · 软件 2  
   [媒体援引泄露统计称俄方战争死亡达 50 万人](https://en.zona.media/article/2026/11/23/rosstat_leaked)；[BugStage 发布，整合 Git 仓库浏览与论坛](https://bugstage.dev)
 - [11月29日 周日](2026/11-29.md) · 15 条｜AI 5 · 软件 3 · 科学 2 · 社会 2 · 金融 1 · 安全 1 · 其他 1  
