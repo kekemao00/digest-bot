@@ -1,6 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 58 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 59 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+
+## 2026 年 12 月
+
+- [12月1日 周二](2026/12-01.md) · 14 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 1 · 时政 1 · 其他 2  
+  [日本央行称 2027 年月度核心通胀或超 3%](https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html)；[西班牙首相败选后辞去党魁，右翼寻求组阁](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)；[微软研究发现，改换提问可找回模型看似遗忘的信息](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)
 
 ## 2026 年 11 月
 
