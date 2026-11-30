@@ -4,6 +4,8 @@
 
 ## 2026 年 11 月
 
+- [11月30日 周一 晚间](2026/11-30-evening.md) · 8 条｜AI 2 · 科学 2 · 金融 1 · 软件 1 · 安全 1 · 时政 1  
+  [印度经济增长 7.9%，央行加息空间扩大](https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html)；[朝鲜官媒称金正恩将访华](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
 - [11月30日 周一](2026/11-30.md) · 9 条｜时政 3 · AI 2 · 软件 2 · 金融 1 · 安全 1  
   [菲律宾前总统杜特尔特因禁毒行动面临谋杀审判](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)；[研究人员用生成模型设计出具有指定功能的蛋白质](https://www.nature.com/articles/s42256-026-01330-9)；[据报 Gmail 将于 2027 年 1 月停用其他地址发信](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 - [11月29日 周日 晚间](2026/11-29-evening.md) · 5 条｜时政 3 · 软件 2  
