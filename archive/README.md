@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 59 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 60 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月2日 周三](2026/12-02.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 社会 2 · 软件 1 · 科学 1 · 时政 1 · 其他 1  
+  [欧元区通胀从三年高点回落，仍可能加息](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html)；[多模型闭环对话出现语义坍缩，13 种干预未能可靠逆转](https://www.nature.com/articles/s42256-026-01345-2)；[研究发现 41 个基因的罕见变异与受教育程度相关](https://doi.org/10.1016/j.cell.2026.11.022)
 - [12月1日 周二 晚间](2026/12-01-evening.md) · 8 条｜AI 3 · 金融 1 · 软件 1 · 科学 1 · 时政 1 · 社会 1  
   [中国开始执行更严格的对外投资监管规则](https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html)；[Anthropic 推迟发布 AI 模型](https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss)
 - [12月1日 周二](2026/12-01.md) · 14 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 1 · 时政 1 · 其他 2  
