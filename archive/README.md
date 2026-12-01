@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月1日 周二 晚间](2026/12-01-evening.md) · 8 条｜AI 3 · 金融 1 · 软件 1 · 科学 1 · 时政 1 · 社会 1  
+  [中国开始执行更严格的对外投资监管规则](https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html)；[Anthropic 推迟发布 AI 模型](https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss)
 - [12月1日 周二](2026/12-01.md) · 14 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 1 · 时政 1 · 其他 2  
   [日本央行称 2027 年月度核心通胀或超 3%](https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html)；[西班牙首相败选后辞去党魁，右翼寻求组阁](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)；[微软研究发现，改换提问可找回模型看似遗忘的信息](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)
 
