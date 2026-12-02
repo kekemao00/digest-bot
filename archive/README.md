@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月2日 周三 晚间](2026/12-02-evening.md) · 8 条｜金融 3 · 时政 2 · AI 1 · 软件 1 · 科学 1  
+  [CNBC 报道，投资人沃伦·巴菲特去世](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)；[游戏玩家协助鉴定与炎症性肠病相关的细菌](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
 - [12月2日 周三](2026/12-02.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 社会 2 · 软件 1 · 科学 1 · 时政 1 · 其他 1  
   [欧元区通胀从三年高点回落，仍可能加息](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html)；[多模型闭环对话出现语义坍缩，13 种干预未能可靠逆转](https://www.nature.com/articles/s42256-026-01345-2)；[研究发现 41 个基因的罕见变异与受教育程度相关](https://doi.org/10.1016/j.cell.2026.11.022)
 - [12月1日 周二 晚间](2026/12-01-evening.md) · 8 条｜AI 3 · 金融 1 · 软件 1 · 科学 1 · 时政 1 · 社会 1  
