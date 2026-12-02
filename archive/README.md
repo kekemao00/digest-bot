@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 60 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 61 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月3日 周四](2026/12-03.md) · 15 条  
+  [Paraguay's ex-first lady charged with money laundering after Ueno bank collapse](https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss)；[Private companies added 76,000 jobs in November, close to expectations](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html)；[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 - [12月2日 周三 晚间](2026/12-02-evening.md) · 8 条｜金融 3 · 时政 2 · AI 1 · 软件 1 · 科学 1  
   [CNBC 报道，投资人沃伦·巴菲特去世](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)；[游戏玩家协助鉴定与炎症性肠病相关的细菌](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
 - [12月2日 周三](2026/12-02.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 社会 2 · 软件 1 · 科学 1 · 时政 1 · 其他 1  
