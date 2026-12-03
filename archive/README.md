@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 61 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 62 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月4日 周五](2026/12-04.md) · 15 条  
+  [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)；[The big November jobs report will be released Friday. Here's what to expect](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html)；[I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 - [12月3日 周四 晚间](2026/12-03-evening.md) · 8 条  
   [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)；[Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html)；[Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
 - [12月3日 周四](2026/12-03.md) · 15 条  
