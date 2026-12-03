@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月3日 周四 晚间](2026/12-03-evening.md) · 8 条  
+  [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)；[Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html)；[Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
 - [12月3日 周四](2026/12-03.md) · 15 条  
   [Paraguay's ex-first lady charged with money laundering after Ueno bank collapse](https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss)；[Private companies added 76,000 jobs in November, close to expectations](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html)；[Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 - [12月2日 周三 晚间](2026/12-02-evening.md) · 8 条｜金融 3 · 时政 2 · AI 1 · 软件 1 · 科学 1  
