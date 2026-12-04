@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 62 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 63 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月5日 周六](2026/12-05.md) · 15 条｜金融 4 · AI 3 · 科学 3 · 软件 2 · 安全 2 · 其他 1  
+  [CISA 确认 Azure API Management 漏洞已被实际利用](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934)；[美国 11 月就业减少 6000 人，失业率小幅下降](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)；[EmbodiVerse 发布具身智能基准，覆盖 143 种形态](https://arxiv.org/abs/2612.04362)
 - [12月4日 周五 晚间](2026/12-04-evening.md) · 8 条  
   [India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)；[Number of billionaires hits record high, banking giant says](https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss)；[Global number of billionaires passes 3,000 for first time, Swiss bank finds](https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss)
 - [12月4日 周五](2026/12-04.md) · 15 条  
