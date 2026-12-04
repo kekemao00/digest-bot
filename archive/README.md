@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月4日 周五 晚间](2026/12-04-evening.md) · 8 条  
+  [India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)；[Number of billionaires hits record high, banking giant says](https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss)；[Global number of billionaires passes 3,000 for first time, Swiss bank finds](https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss)
 - [12月4日 周五](2026/12-04.md) · 15 条  
   [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)；[The big November jobs report will be released Friday. Here's what to expect](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html)；[I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it)
 - [12月3日 周四 晚间](2026/12-03-evening.md) · 8 条  
