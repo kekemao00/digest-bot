@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月5日 周六 晚间](2026/12-05-evening.md) · 5 条｜AI 2 · 金融 1 · 科学 1 · 时政 1  
+  [GitHub 论文声称推翻四维光滑庞加莱猜想](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)；[Nvidia 披露内控缺陷并推迟季度财报](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 - [12月5日 周六](2026/12-05.md) · 15 条｜金融 4 · AI 3 · 科学 3 · 软件 2 · 安全 2 · 其他 1  
   [CISA 确认 Azure API Management 漏洞已被实际利用](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934)；[美国 11 月就业减少 6000 人，失业率小幅下降](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)；[EmbodiVerse 发布具身智能基准，覆盖 143 种形态](https://arxiv.org/abs/2612.04362)
 - [12月4日 周五 晚间](2026/12-04-evening.md) · 8 条  
