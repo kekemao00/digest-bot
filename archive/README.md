@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 63 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 64 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月6日 周日](2026/12-06.md) · 15 条｜AI 5 · 软件 3 · 安全 2 · 科学 2 · 金融 1 · 时政 1 · 社会 1  
+  [美军自 1961 年以来首次执行枪决](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)；[研究比较五个大模型对纳斯达克-100 的前瞻预测](https://arxiv.org/abs/2612.04972)；[研究发现头足类脑扩张依赖外周神经发生器官](https://www.science.org/doi/abs/10.1126/science.aee8374?af=R)
 - [12月5日 周六 晚间](2026/12-05-evening.md) · 5 条｜AI 2 · 金融 1 · 科学 1 · 时政 1  
   [GitHub 论文声称推翻四维光滑庞加莱猜想](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)；[Nvidia 披露内控缺陷并推迟季度财报](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
 - [12月5日 周六](2026/12-05.md) · 15 条｜金融 4 · AI 3 · 科学 3 · 软件 2 · 安全 2 · 其他 1  
