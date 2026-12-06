@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 64 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 65 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月7日 周一](2026/12-07.md) · 15 条｜软件 6 · AI 4 · 时政 2 · 金融 1 · 安全 1 · 科学 1  
+  [舒默宣布不参加 2028 年参议员连任选举](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)；[PingIDM 漏洞可让已认证用户执行任意脚本](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)；[研究发现多模态模型情绪表征接近人脑活动](https://www.nature.com/articles/s42256-026-01338-1)
 - [12月6日 周日 晚间](2026/12-06-evening.md) · 7 条  
   [民众聚集邦迪海滩纪念枪击案周年](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)；[OpenAI 与 Anthropic 加速升级加密系统](https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss)
 - [12月6日 周日](2026/12-06.md) · 15 条｜AI 5 · 软件 3 · 安全 2 · 科学 2 · 金融 1 · 时政 1 · 社会 1  
