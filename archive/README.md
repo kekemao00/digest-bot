@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月6日 周日 晚间](2026/12-06-evening.md) · 7 条  
+  [民众聚集邦迪海滩纪念枪击案周年](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)；[OpenAI 与 Anthropic 加速升级加密系统](https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss)
 - [12月6日 周日](2026/12-06.md) · 15 条｜AI 5 · 软件 3 · 安全 2 · 科学 2 · 金融 1 · 时政 1 · 社会 1  
   [美军自 1961 年以来首次执行枪决](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)；[研究比较五个大模型对纳斯达克-100 的前瞻预测](https://arxiv.org/abs/2612.04972)；[研究发现头足类脑扩张依赖外周神经发生器官](https://www.science.org/doi/abs/10.1126/science.aee8374?af=R)
 - [12月5日 周六 晚间](2026/12-05-evening.md) · 5 条｜AI 2 · 金融 1 · 科学 1 · 时政 1  
