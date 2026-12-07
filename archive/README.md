@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月7日 周一 晚间](2026/12-07-evening.md) · 8 条  
+  [日本 2026 年最大 IPO 因网络攻击暂停](https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss)；[Opus 5.5 改变 42.8% 的企业提示词指令](https://twitter.com/rohanpaul_ai/status/2128994665320079536)
 - [12月7日 周一](2026/12-07.md) · 15 条｜软件 6 · AI 4 · 时政 2 · 金融 1 · 安全 1 · 科学 1  
   [舒默宣布不参加 2028 年参议员连任选举](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)；[PingIDM 漏洞可让已认证用户执行任意脚本](https://support.pingidentity.com/s/article/PingIDM-SECADV202607)；[研究发现多模态模型情绪表征接近人脑活动](https://www.nature.com/articles/s42256-026-01338-1)
 - [12月6日 周日 晚间](2026/12-06-evening.md) · 7 条  
