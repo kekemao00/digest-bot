@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 65 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 66 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月8日 周二](2026/12-08.md) · 15 条  
+  [Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)；[Stock markets are tuning out Trump on tariffs](https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs)；[Trial begins for US soldier in Maduro betting scandal](https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss)
 - [12月7日 周一 晚间](2026/12-07-evening.md) · 8 条  
   [日本 2026 年最大 IPO 因网络攻击暂停](https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss)；[Opus 5.5 改变 42.8% 的企业提示词指令](https://twitter.com/rohanpaul_ai/status/2128994665320079536)
 - [12月7日 周一](2026/12-07.md) · 15 条｜软件 6 · AI 4 · 时政 2 · 金融 1 · 安全 1 · 科学 1  
