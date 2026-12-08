@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 66 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 67 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月9日 周三](2026/12-09.md) · 15 条｜AI 3 · 科学 3 · 金融 2 · 软件 2 · 硬件 2 · 安全 2 · 时政 1  
+  [Obot 用户名漏洞可泄露他人 MCP 工具](https://xz.aliyun.com/news/93626)；[调查称通胀担忧或促美联储春季再加息](https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html)；[ORGWorld 基准评估代理完成组织协作任务](https://arxiv.org/abs/2612.04464)
 - [12月8日 周二 晚间](2026/12-08-evening.md) · 8 条  
   [德国东部州议员关键投票，极右翼 AfD 逼近执政](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)；[人工智能可能解锁数字秘密，隐私风险受关注](https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss)
 - [12月8日 周二](2026/12-08.md) · 15 条  
