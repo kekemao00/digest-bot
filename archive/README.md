@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月8日 周二 晚间](2026/12-08-evening.md) · 8 条  
+  [德国东部州议员关键投票，极右翼 AfD 逼近执政](https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss)；[人工智能可能解锁数字秘密，隐私风险受关注](https://www.aljazeera.com/features/2026/12/8/could-ai-unlock-your-digital-secrets-whats-at-stake?traffic_source=rss)
 - [12月8日 周二](2026/12-08.md) · 15 条  
   [Nvidia shares fall further as Huang's affair delays financial filing](https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss)；[Stock markets are tuning out Trump on tariffs](https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs)；[Trial begins for US soldier in Maduro betting scandal](https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss)
 - [12月7日 周一 晚间](2026/12-07-evening.md) · 8 条  
