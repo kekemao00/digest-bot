@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月9日 周三 晚间](2026/12-09-evening.md) · 5 条｜金融 2 · 软件 2 · AI 1  
+  [特朗普要求各国降息，美联储预计加息 25 个基点](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html)；[微软警告 AI 专用数学语言可能难以被人类监督](https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss)
 - [12月9日 周三](2026/12-09.md) · 15 条｜AI 3 · 科学 3 · 金融 2 · 软件 2 · 硬件 2 · 安全 2 · 时政 1  
   [Obot 用户名漏洞可泄露他人 MCP 工具](https://xz.aliyun.com/news/93626)；[调查称通胀担忧或促美联储春季再加息](https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html)；[ORGWorld 基准评估代理完成组织协作任务](https://arxiv.org/abs/2612.04464)
 - [12月8日 周二 晚间](2026/12-08-evening.md) · 8 条  
