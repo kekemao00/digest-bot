@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 67 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 68 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月10日 周四](2026/12-10.md) · 15 条｜AI 3 · 科学 3 · 金融 1 · 安全 1 · 其他 7  
+  [Vidu S3 可在消费级 GPU 实时生成 1080p 视频](https://arxiv.org/abs/2612.05429)；[三维尘埃图揭示超级泡泡塑造银河局部气体结构](https://www.nature.com/articles/s41586-026-11364-z)；[研究评估冗余控制器故障切换下后量子签名安全性](https://paper.seebug.org/3545)
 - [12月9日 周三 晚间](2026/12-09-evening.md) · 5 条｜金融 2 · 软件 2 · AI 1  
   [特朗普要求各国降息，美联储预计加息 25 个基点](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html)；[微软警告 AI 专用数学语言可能难以被人类监督](https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss)
 - [12月9日 周三](2026/12-09.md) · 15 条｜AI 3 · 科学 3 · 金融 2 · 软件 2 · 硬件 2 · 安全 2 · 时政 1  
