@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月10日 周四 晚间](2026/12-10-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 科学 1 · 社会 1  
+  [美联储加息并暗示 2027 年或继续加息](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)；[Neovim 0.13 加入多光标和 Remote-SSH](https://neovim.io/news/release-0.13/)
 - [12月10日 周四](2026/12-10.md) · 15 条｜AI 3 · 科学 3 · 金融 1 · 安全 1 · 其他 7  
   [Vidu S3 可在消费级 GPU 实时生成 1080p 视频](https://arxiv.org/abs/2612.05429)；[三维尘埃图揭示超级泡泡塑造银河局部气体结构](https://www.nature.com/articles/s41586-026-11364-z)；[研究评估冗余控制器故障切换下后量子签名安全性](https://paper.seebug.org/3545)
 - [12月9日 周三 晚间](2026/12-09-evening.md) · 5 条｜金融 2 · 软件 2 · AI 1  
