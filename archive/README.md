@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 68 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 69 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月11日 周五](2026/12-11.md) · 15 条｜AI 4 · 科学 3 · 金融 2 · 软件 2 · 安全 2 · 时政 2  
+  [TeamCity 授权绕过漏洞已被利用，可窃取构建机密](https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858)；[美国 11 月 CPI 预计环比下降 0.1%，同比为 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)；[研究发现肿瘤—脑干回路驱动癌症髓系生成](https://www.science.org/doi/abs/10.1126/science.aed1271?af=R)
 - [12月10日 周四 晚间](2026/12-10-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 科学 1 · 社会 1  
   [美联储加息并暗示 2027 年或继续加息](https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss)；[Neovim 0.13 加入多光标和 Remote-SSH](https://neovim.io/news/release-0.13/)
 - [12月10日 周四](2026/12-10.md) · 15 条｜AI 3 · 科学 3 · 金融 1 · 安全 1 · 其他 7  
