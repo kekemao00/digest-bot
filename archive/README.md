@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 69 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 70 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月12日 周六](2026/12-12.md) · 15 条｜软件 3 · 科学 3 · AI 2 · 金融 2 · 硬件 2 · 安全 2 · 时政 1  
+  [基辅市中心汽车炸弹炸死三名乌军高官](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)；[研究揭示植物硝酸盐感知与生长调控通路](https://www.science.org/doi/abs/10.1126/science.aed2894?af=R)；[综述提出覆盖七大领域的统一代码生成范式](https://arxiv.org/abs/2612.11844)
 - [12月11日 周五 晚间](2026/12-11-evening.md) · 8 条｜AI 3 · 金融 2 · 社会 2 · 时政 1  
   [Eisenkot 接任以色列总理并主持首次内阁会议](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)；[监管机构发布更新银行资本框架的最终规则](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - [12月11日 周五](2026/12-11.md) · 15 条｜AI 4 · 科学 3 · 金融 2 · 软件 2 · 安全 2 · 时政 2  
