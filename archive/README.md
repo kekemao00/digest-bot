@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月11日 周五 晚间](2026/12-11-evening.md) · 8 条｜AI 3 · 金融 2 · 社会 2 · 时政 1  
+  [Eisenkot 接任以色列总理并主持首次内阁会议](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)；[监管机构发布更新银行资本框架的最终规则](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
 - [12月11日 周五](2026/12-11.md) · 15 条｜AI 4 · 科学 3 · 金融 2 · 软件 2 · 安全 2 · 时政 2  
   [TeamCity 授权绕过漏洞已被利用，可窃取构建机密](https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858)；[美国 11 月 CPI 预计环比下降 0.1%，同比为 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html)；[研究发现肿瘤—脑干回路驱动癌症髓系生成](https://www.science.org/doi/abs/10.1126/science.aed1271?af=R)
 - [12月10日 周四 晚间](2026/12-10-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 科学 1 · 社会 1  
