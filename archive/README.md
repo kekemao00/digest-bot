@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 70 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 71 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月13日 周日](2026/12-13.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 科学 2 · 软件 1 · 时政 1 · 社会 1 · 其他 1  
+  [塞尔维亚爆炸幸存者讲述爆炸震撼住宅后惊醒于尖叫声](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)；[不论是否开战，阿布扎比都想成为资本之都](https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital)；[伊拉克否认寻求购买俄罗斯 S-400 防空系统](https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss)
 - [12月12日 周六 晚间](2026/12-12-evening.md) · 6 条｜AI 2 · 时政 2 · 软件 1 · 其他 1  
   [俄乌支持特朗普推动的圣诞元旦停火方案](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)；[OpenAI 网站出现 GPT-6.3 Astra 模型条目](https://openai.com/index/introducing-gpt-6-3-astra/)
 - [12月12日 周六](2026/12-12.md) · 15 条｜软件 3 · 科学 3 · AI 2 · 金融 2 · 硬件 2 · 安全 2 · 时政 1  
