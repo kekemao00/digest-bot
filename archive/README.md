@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月12日 周六 晚间](2026/12-12-evening.md) · 6 条｜AI 2 · 时政 2 · 软件 1 · 其他 1  
+  [俄乌支持特朗普推动的圣诞元旦停火方案](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)；[OpenAI 网站出现 GPT-6.3 Astra 模型条目](https://openai.com/index/introducing-gpt-6-3-astra/)
 - [12月12日 周六](2026/12-12.md) · 15 条｜软件 3 · 科学 3 · AI 2 · 金融 2 · 硬件 2 · 安全 2 · 时政 1  
   [基辅市中心汽车炸弹炸死三名乌军高官](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)；[研究揭示植物硝酸盐感知与生长调控通路](https://www.science.org/doi/abs/10.1126/science.aed2894?af=R)；[综述提出覆盖七大领域的统一代码生成范式](https://arxiv.org/abs/2612.11844)
 - [12月11日 周五 晚间](2026/12-11-evening.md) · 8 条｜AI 3 · 金融 2 · 社会 2 · 时政 1  
