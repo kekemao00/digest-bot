@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月13日 周日 晚间](2026/12-13-evening.md) · 7 条｜科学 2 · AI 1 · 金融 1 · 软件 1 · 硬件 1 · 社会 1  
+  [南大洋酸化接近溶解贝壳的临界阈值](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)；[阿根廷通胀下降之际，贫困率再次上升](https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss)
 - [12月13日 周日](2026/12-13.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 科学 2 · 软件 1 · 时政 1 · 社会 1 · 其他 1  
   [塞尔维亚爆炸幸存者讲述爆炸震撼住宅后惊醒于尖叫声](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)；[不论是否开战，阿布扎比都想成为资本之都](https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital)；[伊拉克否认寻求购买俄罗斯 S-400 防空系统](https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss)
 - [12月12日 周六 晚间](2026/12-12-evening.md) · 6 条｜AI 2 · 时政 2 · 软件 1 · 其他 1  
