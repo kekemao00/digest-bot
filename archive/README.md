@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 71 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 72 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月14日 周一](2026/12-14.md) · 14 条｜AI 4 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 社会 2  
+  [研究揭示基础设施误配置可导致认证绕过](https://portswigger.net/research/pwned-as-intended)；[随机疏水–亲水链可折叠并催化](https://doi.org/10.1073/pnas.2624518123)；[GPT-6 Cyber 助 Mozilla 发现 146 个 Firefox…](https://openai.com/business/customer-stories/mozilla-firefox-security)
 - [12月13日 周日 晚间](2026/12-13-evening.md) · 7 条｜科学 2 · AI 1 · 金融 1 · 软件 1 · 硬件 1 · 社会 1  
   [南大洋酸化接近溶解贝壳的临界阈值](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)；[阿根廷通胀下降之际，贫困率再次上升](https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss)
 - [12月13日 周日](2026/12-13.md) · 15 条｜AI 5 · 金融 2 · 安全 2 · 科学 2 · 软件 1 · 时政 1 · 社会 1 · 其他 1  
