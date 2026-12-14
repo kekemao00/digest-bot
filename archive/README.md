@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月14日 周一 晚间](2026/12-14-evening.md) · 7 条｜软件 4 · AI 1 · 金融 1 · 时政 1  
+  [美国股市估值仍高于历史水平，AI 泡沫担忧未消](https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss)；[Gravity Linux 让 M4 Mac 支持 Vulkan 1.4](https://gravitylinux.org/blog/m4-release/)
 - [12月14日 周一](2026/12-14.md) · 14 条｜AI 4 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 社会 2  
   [研究揭示基础设施误配置可导致认证绕过](https://portswigger.net/research/pwned-as-intended)；[随机疏水–亲水链可折叠并催化](https://doi.org/10.1073/pnas.2624518123)；[GPT-6 Cyber 助 Mozilla 发现 146 个 Firefox…](https://openai.com/business/customer-stories/mozilla-firefox-security)
 - [12月13日 周日 晚间](2026/12-13-evening.md) · 7 条｜科学 2 · AI 1 · 金融 1 · 软件 1 · 硬件 1 · 社会 1  
