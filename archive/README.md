@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 72 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 73 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月15日 周二](2026/12-15.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 2 · 硬件 1 · 时政 1 · 社会 1  
+  [甘肃地震致 61 人死亡，救援仍在严寒中进行](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)；[印度 11 月零售通胀升至 6.17%，低于预期](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html)；[AI 渗透测试工具可分析代码并执行真实漏洞利用](https://github.com/KeygraphHQ/shannon)
 - [12月14日 周一 晚间](2026/12-14-evening.md) · 7 条｜软件 4 · AI 1 · 金融 1 · 时政 1  
   [美国股市估值仍高于历史水平，AI 泡沫担忧未消](https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss)；[Gravity Linux 让 M4 Mac 支持 Vulkan 1.4](https://gravitylinux.org/blog/m4-release/)
 - [12月14日 周一](2026/12-14.md) · 14 条｜AI 4 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 社会 2  
