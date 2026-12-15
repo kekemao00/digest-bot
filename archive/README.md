@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 73 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 74 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月16日 周三](2026/12-16.md) · 15 条｜AI 5 · 软件 4 · 金融 2 · 安全 2 · 科学 1 · 时政 1  
+  [11 月批发价跌 0.1%，剔除食品和能源后涨 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)；[特朗普称乌克兰停战需要俄乌双方配合](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)；[用于临床推理的 5600 亿参数医学模型开放权重](https://arxiv.org/abs/2612.16318)
 - [12月15日 周二 晚间](2026/12-15-evening.md) · 8 条｜AI 3 · 软件 3 · 金融 1 · 时政 1  
   [中国 11 月投资继续下滑，多项经济指标低于预期](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html)；[美国在 G20 峰会上与越南、印度签署贸易协议](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss)
 - [12月15日 周二](2026/12-15.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 2 · 硬件 1 · 时政 1 · 社会 1  
