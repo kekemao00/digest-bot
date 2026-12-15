@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月15日 周二 晚间](2026/12-15-evening.md) · 8 条｜AI 3 · 软件 3 · 金融 1 · 时政 1  
+  [中国 11 月投资继续下滑，多项经济指标低于预期](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html)；[美国在 G20 峰会上与越南、印度签署贸易协议](https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss)
 - [12月15日 周二](2026/12-15.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 安全 2 · 科学 2 · 硬件 1 · 时政 1 · 社会 1  
   [甘肃地震致 61 人死亡，救援仍在严寒中进行](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)；[印度 11 月零售通胀升至 6.17%，低于预期](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html)；[AI 渗透测试工具可分析代码并执行真实漏洞利用](https://github.com/KeygraphHQ/shannon)
 - [12月14日 周一 晚间](2026/12-14-evening.md) · 7 条｜软件 4 · AI 1 · 金融 1 · 时政 1  
