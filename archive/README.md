@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月16日 周三 晚间](2026/12-16-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 时政 2  
+  [特朗普称普京愿达成协议，泽连斯基不愿](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)；[驾驶辅助软件 OpenPilot 1.0 发布](https://blog.comma.ai/openpilot1.0/)
 - [12月16日 周三](2026/12-16.md) · 15 条｜AI 5 · 软件 4 · 金融 2 · 安全 2 · 科学 1 · 时政 1  
   [11 月批发价跌 0.1%，剔除食品和能源后涨 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)；[特朗普称乌克兰停战需要俄乌双方配合](https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss)；[用于临床推理的 5600 亿参数医学模型开放权重](https://arxiv.org/abs/2612.16318)
 - [12月15日 周二 晚间](2026/12-15-evening.md) · 8 条｜AI 3 · 软件 3 · 金融 1 · 时政 1  
