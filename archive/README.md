@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 74 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 75 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月17日 周四](2026/12-17.md) · 15 条｜AI 5 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 硬件 1 · 时政 1  
+  [以军称炮火误击叙南部联合国阵地，致 4 名维和人员死亡](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)；[评测中 AI 撰写完整 CT 报告的失败率为 81% 至 93%](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)；[天然抗生素通过核糖体新靶点抑制分枝杆菌蛋白质合成](https://www.nature.com/articles/s41586-026-11422-6)
 - [12月16日 周三 晚间](2026/12-16-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 时政 2  
   [特朗普称普京愿达成协议，泽连斯基不愿](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)；[驾驶辅助软件 OpenPilot 1.0 发布](https://blog.comma.ai/openpilot1.0/)
 - [12月16日 周三](2026/12-16.md) · 15 条｜AI 5 · 软件 4 · 金融 2 · 安全 2 · 科学 1 · 时政 1  
