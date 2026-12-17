@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月17日 周四 晚间](2026/12-17-evening.md) · 8 条  
+  [Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)；[Europe’s major central banks poised to follow the Fed with year-end rate hikes](https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html)；[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)
 - [12月17日 周四](2026/12-17.md) · 15 条｜AI 5 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 硬件 1 · 时政 1  
   [以军称炮火误击叙南部联合国阵地，致 4 名维和人员死亡](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss)；[评测中 AI 撰写完整 CT 报告的失败率为 81% 至 93%](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)；[天然抗生素通过核糖体新靶点抑制分枝杆菌蛋白质合成](https://www.nature.com/articles/s41586-026-11422-6)
 - [12月16日 周三 晚间](2026/12-16-evening.md) · 8 条｜AI 2 · 金融 2 · 软件 2 · 时政 2  
