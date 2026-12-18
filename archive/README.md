@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月18日 周五 晚间](2026/12-18-evening.md) · 5 条｜AI 1 · 金融 1 · 硬件 1 · 安全 1 · 科学 1  
+  [日本央行加息至 1.5%，创 1995 年以来新高](https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss)；[NoModem 在 ESP32-S3 上实现无卡 LTE](https://github.com/jonathanmuller/NoModem)
 - [12月18日 周五](2026/12-18.md) · 15 条  
   [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)；[European Central Bank follows Fed with rate hike after surprise UK hold](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)；[Own Your Phone](https://www.ownyourphone.org/)
 - [12月17日 周四 晚间](2026/12-17-evening.md) · 8 条  
