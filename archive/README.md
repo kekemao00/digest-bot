@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 76 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 77 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月19日 周六](2026/12-19.md) · 15 条｜AI 5 · 软件 3 · 科学 3 · 安全 2 · 金融 1 · 社会 1  
+  [日本加息至 31 年新高，通胀率升至 2.5%](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)；[Git LFS 3.8.1 修复任意命令执行漏洞](https://xz.aliyun.com/news/93710)；[研究发现染色体因子可阻止 WAPL 释放黏连蛋白](https://www.nature.com/articles/s41586-026-11416-4)
 - [12月18日 周五 晚间](2026/12-18-evening.md) · 5 条｜AI 1 · 金融 1 · 硬件 1 · 安全 1 · 科学 1  
   [日本央行加息至 1.5%，创 1995 年以来新高](https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss)；[NoModem 在 ESP32-S3 上实现无卡 LTE](https://github.com/jonathanmuller/NoModem)
 - [12月18日 周五](2026/12-18.md) · 15 条  
