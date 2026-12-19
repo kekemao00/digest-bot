@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月19日 周六 晚间](2026/12-19-evening.md) · 7 条｜软件 4 · 时政 2 · AI 1  
+  [美国拟向以色列出售价值 70 亿美元的武器](https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss)；[经验证的 Rattle 解析器被发现有三处缺陷](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 - [12月19日 周六](2026/12-19.md) · 15 条｜AI 5 · 软件 3 · 科学 3 · 安全 2 · 金融 1 · 社会 1  
   [日本加息至 31 年新高，通胀率升至 2.5%](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html)；[Git LFS 3.8.1 修复任意命令执行漏洞](https://xz.aliyun.com/news/93710)；[研究发现染色体因子可阻止 WAPL 释放黏连蛋白](https://www.nature.com/articles/s41586-026-11416-4)
 - [12月18日 周五 晚间](2026/12-18-evening.md) · 5 条｜AI 1 · 金融 1 · 硬件 1 · 安全 1 · 科学 1  
