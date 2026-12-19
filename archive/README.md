@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 77 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 78 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月20日 周日](2026/12-20.md) · 15 条｜AI 6 · 软件 4 · 科学 2 · 安全 1 · 时政 1 · 社会 1  
+  [罗马尼亚指控俄罗斯在北约成员国水域袭击三艘货船](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)；[语音深伪检测综合等错误率从 16.3% 降至 4.05%](https://arxiv.org/abs/2612.23279)；[研究发现细胞外基质可调控前列腺癌细胞的类型转换](https://www.science.org/doi/abs/10.1126/science.aee0783?af=R)
 - [12月19日 周六 晚间](2026/12-19-evening.md) · 7 条｜软件 4 · 时政 2 · AI 1  
   [美国拟向以色列出售价值 70 亿美元的武器](https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss)；[经验证的 Rattle 解析器被发现有三处缺陷](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 - [12月19日 周六](2026/12-19.md) · 15 条｜AI 5 · 软件 3 · 科学 3 · 安全 2 · 金融 1 · 社会 1  
