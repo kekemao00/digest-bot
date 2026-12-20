@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月20日 周日 晚间](2026/12-20-evening.md) · 4 条｜时政 2 · 科学 1 · 社会 1  
+  [特拉维夫数千人上街抗议，现场爆发暴力冲突](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)；[一项研究探讨有理数域上椭圆曲线的 BSD 秩猜想](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 - [12月20日 周日](2026/12-20.md) · 15 条｜AI 6 · 软件 4 · 科学 2 · 安全 1 · 时政 1 · 社会 1  
   [罗马尼亚指控俄罗斯在北约成员国水域袭击三艘货船](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)；[语音深伪检测综合等错误率从 16.3% 降至 4.05%](https://arxiv.org/abs/2612.23279)；[研究发现细胞外基质可调控前列腺癌细胞的类型转换](https://www.science.org/doi/abs/10.1126/science.aee0783?af=R)
 - [12月19日 周六 晚间](2026/12-19-evening.md) · 7 条｜软件 4 · 时政 2 · AI 1  
