@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 78 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 79 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月21日 周一](2026/12-21.md) · 14 条｜AI 5 · 软件 2 · 安全 2 · 社会 2 · 金融 1 · 时政 1 · 其他 1  
+  [GPT-Live-1.2 支持边看共享画面边语音对话](https://openai.com/index/introducing-gpt-live-1-2)；[数万名真主党支持者在贝鲁特市中心抗议](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)；[美国牛奶和牛肉样品中检出“永久化学品](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
 - [12月20日 周日 晚间](2026/12-20-evening.md) · 4 条｜时政 2 · 科学 1 · 社会 1  
   [特拉维夫数千人上街抗议，现场爆发暴力冲突](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)；[一项研究探讨有理数域上椭圆曲线的 BSD 秩猜想](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
 - [12月20日 周日](2026/12-20.md) · 15 条｜AI 6 · 软件 4 · 科学 2 · 安全 1 · 时政 1 · 社会 1  
