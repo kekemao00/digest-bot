@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月21日 周一 晚间](2026/12-21-evening.md) · 7 条｜AI 4 · 时政 3  
+  [中国警告将回应美国限制 AI 芯片出口的法案](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)；[Anthropic 拟禁用 Claude 预训练新模型](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 - [12月21日 周一](2026/12-21.md) · 14 条｜AI 5 · 软件 2 · 安全 2 · 社会 2 · 金融 1 · 时政 1 · 其他 1  
   [GPT-Live-1.2 支持边看共享画面边语音对话](https://openai.com/index/introducing-gpt-live-1-2)；[数万名真主党支持者在贝鲁特市中心抗议](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss)；[美国牛奶和牛肉样品中检出“永久化学品](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
 - [12月20日 周日 晚间](2026/12-20-evening.md) · 4 条｜时政 2 · 科学 1 · 社会 1  
