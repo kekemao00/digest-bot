@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 79 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 80 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月22日 周二](2026/12-22.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 科学 2 · 安全 1 · 时政 1 · 其他 3  
+  [美国国会通过 AI 芯片出口限制措施](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)；[一项与 P 对 NP 问题密切相关的假设被推翻](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)；[Daybreak 引入 GPT‑6.2 Cyber 模型](https://openai.com/index/introducing-gpt-6-2-cyber)
 - [12月21日 周一 晚间](2026/12-21-evening.md) · 7 条｜AI 4 · 时政 3  
   [中国警告将回应美国限制 AI 芯片出口的法案](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)；[Anthropic 拟禁用 Claude 预训练新模型](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 - [12月21日 周一](2026/12-21.md) · 14 条｜AI 5 · 软件 2 · 安全 2 · 社会 2 · 金融 1 · 时政 1 · 其他 1  
