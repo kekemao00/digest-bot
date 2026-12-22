@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月22日 周二 晚间](2026/12-22-evening.md) · 8 条｜AI 4 · 软件 2 · 金融 1 · 社会 1  
+  [资金流入国债，中国债券收益率创新低](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)；[Meta 被指通过做种分享 82TB 盗版书籍](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
 - [12月22日 周二](2026/12-22.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 科学 2 · 安全 1 · 时政 1 · 其他 3  
   [美国国会通过 AI 芯片出口限制措施](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)；[一项与 P 对 NP 问题密切相关的假设被推翻](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)；[Daybreak 引入 GPT‑6.2 Cyber 模型](https://openai.com/index/introducing-gpt-6-2-cyber)
 - [12月21日 周一 晚间](2026/12-21-evening.md) · 7 条｜AI 4 · 时政 3  
