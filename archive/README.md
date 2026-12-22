@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 80 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 81 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月23日 周三](2026/12-23.md) · 15 条｜AI 5 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 其他 2  
+  [SpaceX 首次在同一次飞行中回收星舰两级火箭](https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss)；[Opus 和 Sonnet 均发布 5.6 版](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)；[Nextcloud 漏洞可让持有密码者绕过双因素认证](https://xz.aliyun.com/news/93831)
 - [12月22日 周二 晚间](2026/12-22-evening.md) · 8 条｜AI 4 · 软件 2 · 金融 1 · 社会 1  
   [资金流入国债，中国债券收益率创新低](https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html)；[Meta 被指通过做种分享 82TB 盗版书籍](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
 - [12月22日 周二](2026/12-22.md) · 15 条｜AI 3 · 软件 3 · 金融 2 · 科学 2 · 安全 1 · 时政 1 · 其他 3  
