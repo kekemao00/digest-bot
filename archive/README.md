@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 81 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 82 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月24日 周四](2026/12-24.md) · 15 条｜AI 5 · 科学 4 · 软件 2 · 金融 1 · 硬件 1 · 安全 1 · 时政 1  
+  [美国核心 PCE 通胀率升至三年来最高水平](https://www.cnbc.com/2026/12/23/pce-inflation-november.html)；[和平委员会官员称国际部队将于 2 月前进驻加沙](https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss)；[对 550 万篇论文的分析发现，AI 虚构引文激增](https://www.nature.com/articles/s41586-026-11457-9)
 - [12月23日 周三 晚间](2026/12-23-evening.md) · 8 条｜AI 3 · 时政 2 · 金融 1 · 软件 1 · 社会 1  
   [据《纽约时报》报道，克林特·伊斯特伍德去世](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)；[日本大型银行看好印度信贷增长，投入数十亿美元](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
 - [12月23日 周三](2026/12-23.md) · 15 条｜AI 5 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 其他 2  
