@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月23日 周三 晚间](2026/12-23-evening.md) · 8 条｜AI 3 · 时政 2 · 金融 1 · 软件 1 · 社会 1  
+  [据《纽约时报》报道，克林特·伊斯特伍德去世](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)；[日本大型银行看好印度信贷增长，投入数十亿美元](https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html)
 - [12月23日 周三](2026/12-23.md) · 15 条｜AI 5 · 金融 2 · 软件 2 · 安全 2 · 科学 2 · 其他 2  
   [SpaceX 首次在同一次飞行中回收星舰两级火箭](https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss)；[Opus 和 Sonnet 均发布 5.6 版](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)；[Nextcloud 漏洞可让持有密码者绕过双因素认证](https://xz.aliyun.com/news/93831)
 - [12月22日 周二 晚间](2026/12-22-evening.md) · 8 条｜AI 4 · 软件 2 · 金融 1 · 社会 1  
