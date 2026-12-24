@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 82 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 83 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月25日 周五](2026/12-25.md) · 15 条  
+  [Canadian banks seek to ease cash shortage concerns after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)；[What’s behind the $1 trillion US holiday shopping spree?](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss)；[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 - [12月24日 周四 晚间](2026/12-24-evening.md) · 8 条  
   [From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026](https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html)；[Ukraine and European allies call for 48-hour truce to extend into January](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)；[Serbia’s ex-central bank chief Dejan Soskic asked to form next government](https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss)
 - [12月24日 周四](2026/12-24.md) · 15 条｜AI 5 · 科学 4 · 软件 2 · 金融 1 · 硬件 1 · 安全 1 · 时政 1  
