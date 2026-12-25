@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 83 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 84 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月26日 周六](2026/12-26.md) · 15 条｜AI 5 · 时政 3 · 软件 2 · 安全 2 · 金融 1 · 硬件 1 · 科学 1  
+  [芬兰击落的物体很可能是俄罗斯巡航导弹](https://yle.fi/a/74-20264001)；[研究用 70 个网站测试 AI 智能体的网站重建能力](https://arxiv.org/abs/2612.39766)；[研究利用电场提升钙钛矿组件效率与耐久性](https://www.science.org/doi/abs/10.1126/science.aei7982?af=R)
 - [12月25日 周五 晚间](2026/12-25-evening.md) · 7 条  
   [Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)；[Trump set to sign bill seeking AI chip curbs on China: What we know](https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss)；[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 - [12月25日 周五](2026/12-25.md) · 15 条  
