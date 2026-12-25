@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月25日 周五 晚间](2026/12-25-evening.md) · 7 条  
+  [Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)；[Trump set to sign bill seeking AI chip curbs on China: What we know](https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss)；[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
 - [12月25日 周五](2026/12-25.md) · 15 条  
   [Canadian banks seek to ease cash shortage concerns after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)；[What’s behind the $1 trillion US holiday shopping spree?](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss)；[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
 - [12月24日 周四 晚间](2026/12-24-evening.md) · 8 条  
