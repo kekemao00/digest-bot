@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 84 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 85 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月27日 周日](2026/12-27.md) · 15 条｜AI 4 · 软件 2 · 安全 2 · 科学 2 · 时政 2 · 金融 1 · 社会 1 · 其他 1  
+  [以色列称空袭打击真主党最高军事指挥官](https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss)；[研究量化市场低效率的理论下界](https://arxiv.org/abs/2612.40434)；[研究实现零样本从头设计金属酶](https://www.science.org/doi/abs/10.1126/science.aej3009?af=R)
 - [12月26日 周六 晚间](2026/12-26-evening.md) · 4 条｜AI 2 · 时政 2  
   [乍得军方称博科圣地袭击致 56 名士兵死亡](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss)；[Claude Opus 5.6 登顶 AI 评测榜](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 - [12月26日 周六](2026/12-26.md) · 15 条｜AI 5 · 时政 3 · 软件 2 · 安全 2 · 金融 1 · 硬件 1 · 科学 1  
