@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月26日 周六 晚间](2026/12-26-evening.md) · 4 条｜AI 2 · 时政 2  
+  [乍得军方称博科圣地袭击致 56 名士兵死亡](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss)；[Claude Opus 5.6 登顶 AI 评测榜](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)
 - [12月26日 周六](2026/12-26.md) · 15 条｜AI 5 · 时政 3 · 软件 2 · 安全 2 · 金融 1 · 硬件 1 · 科学 1  
   [芬兰击落的物体很可能是俄罗斯巡航导弹](https://yle.fi/a/74-20264001)；[研究用 70 个网站测试 AI 智能体的网站重建能力](https://arxiv.org/abs/2612.39766)；[研究利用电场提升钙钛矿组件效率与耐久性](https://www.science.org/doi/abs/10.1126/science.aei7982?af=R)
 - [12月25日 周五 晚间](2026/12-25-evening.md) · 7 条  
