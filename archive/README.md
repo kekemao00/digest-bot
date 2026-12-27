@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 85 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 86 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月28日 周一](2026/12-28.md) · 11 条｜软件 5 · AI 3 · 金融 1 · 科学 1 · 时政 1  
+  [塞尔维亚学生运动宣布赢得总统选举](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)；[伊朗战时预算下通胀继续高于工资涨幅](https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss)；[NebulaGuard 为移动 GUI 智能体提供统一安全护栏](https://paper.seebug.org/3551)
 - [12月27日 周日 晚间](2026/12-27-evening.md) · 3 条｜时政 2 · 社会 1  
   [元综述评估了减少犯罪与暴力的干预方法](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)；[以色列警方与示威者冲突，数十人受伤](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss)
 - [12月27日 周日](2026/12-27.md) · 15 条｜AI 4 · 软件 2 · 安全 2 · 科学 2 · 时政 2 · 金融 1 · 社会 1 · 其他 1  
