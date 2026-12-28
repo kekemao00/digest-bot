@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月28日 周一 晚间](2026/12-28-evening.md) · 6 条｜时政 2 · 金融 1 · 硬件 1 · 安全 1 · 社会 1  
+  [特朗普称不会签署严格限制 AI 芯片出口法案](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)；[测试显示 M4 Max 运行 Linux 续航最高提升至 2.8 倍](https://axxzywastaken.github.io/aurora-feed/)
 - [12月28日 周一](2026/12-28.md) · 11 条｜软件 5 · AI 3 · 金融 1 · 科学 1 · 时政 1  
   [塞尔维亚学生运动宣布赢得总统选举](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)；[伊朗战时预算下通胀继续高于工资涨幅](https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss)；[NebulaGuard 为移动 GUI 智能体提供统一安全护栏](https://paper.seebug.org/3551)
 - [12月27日 周日 晚间](2026/12-27-evening.md) · 3 条｜时政 2 · 社会 1  
