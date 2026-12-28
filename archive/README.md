@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 86 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 87 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月29日 周二](2026/12-29.md) · 12 条｜软件 3 · 时政 3 · 安全 2 · AI 1 · 社会 1 · 其他 2  
+  [美国据报已对古巴发动空袭](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)；[SonicWall SMA1000 曝认证绕过漏洞](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024)；[研究称 LLM 可能改变科研选题与发表激励](https://doi.org/10.1073/pnas.2625657124)
 - [12月28日 周一 晚间](2026/12-28-evening.md) · 6 条｜时政 2 · 金融 1 · 硬件 1 · 安全 1 · 社会 1  
   [特朗普称不会签署严格限制 AI 芯片出口法案](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)；[测试显示 M4 Max 运行 Linux 续航最高提升至 2.8 倍](https://axxzywastaken.github.io/aurora-feed/)
 - [12月28日 周一](2026/12-28.md) · 11 条｜软件 5 · AI 3 · 金融 1 · 科学 1 · 时政 1  
