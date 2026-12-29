@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月29日 周二 晚间](2026/12-29-evening.md) · 4 条｜AI 1 · 金融 1 · 软件 1 · 时政 1  
+  [特朗普袭击古巴后，民主党推动限制战争权力](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)；[资金不足使 Linux man-pages 停止维护](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 - [12月29日 周二](2026/12-29.md) · 12 条｜软件 3 · 时政 3 · 安全 2 · AI 1 · 社会 1 · 其他 2  
   [美国据报已对古巴发动空袭](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1)；[SonicWall SMA1000 曝认证绕过漏洞](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024)；[研究称 LLM 可能改变科研选题与发表激励](https://doi.org/10.1073/pnas.2625657124)
 - [12月28日 周一 晚间](2026/12-28-evening.md) · 6 条｜时政 2 · 金融 1 · 硬件 1 · 安全 1 · 社会 1  
