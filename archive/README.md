@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 87 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 88 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月30日 周三](2026/12-30.md) · 15 条｜AI 4 · 软件 4 · 安全 2 · 金融 1 · 科学 1 · 时政 1 · 社会 1 · 其他 1  
+  [GLPI 插件漏洞可导致未认证远程代码执行](https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5)；[美国为袭击古巴辩护，中俄在联合国批评](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)；[Uspace 同时预测视频深度与相机姿态](https://arxiv.org/abs/2612.41456)
 - [12月29日 周二 晚间](2026/12-29-evening.md) · 4 条｜AI 1 · 金融 1 · 软件 1 · 时政 1  
   [特朗普袭击古巴后，民主党推动限制战争权力](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)；[资金不足使 Linux man-pages 停止维护](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 - [12月29日 周二](2026/12-29.md) · 12 条｜软件 3 · 时政 3 · 安全 2 · AI 1 · 社会 1 · 其他 2  
