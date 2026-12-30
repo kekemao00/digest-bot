@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月30日 周三 晚间](2026/12-30-evening.md) · 4 条｜AI 2 · 硬件 1 · 社会 1  
+  [AI 对生产率的影响尚缺乏明确证据](https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics)；[Nevis 免税飞地计划引发岛民反对](https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss)
 - [12月30日 周三](2026/12-30.md) · 15 条｜AI 4 · 软件 4 · 安全 2 · 金融 1 · 科学 1 · 时政 1 · 社会 1 · 其他 1  
   [GLPI 插件漏洞可导致未认证远程代码执行](https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5)；[美国为袭击古巴辩护，中俄在联合国批评](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)；[Uspace 同时预测视频深度与相机姿态](https://arxiv.org/abs/2612.41456)
 - [12月29日 周二 晚间](2026/12-29-evening.md) · 4 条｜AI 1 · 金融 1 · 软件 1 · 时政 1  
