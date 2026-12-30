@@ -1,9 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 88 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 89 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
 
 ## 2026 年 12 月
 
+- [12月31日 周四](2026/12-31.md) · 15 条｜AI 5 · 软件 3 · 金融 2 · 安全 2 · 时政 2 · 硬件 1  
+  [俄乌第二次 48 小时停火生效](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)；[Trellix HX Console 漏洞已被实际利用](https://www.trellix.com/trust/information-security/security-advisory/)；[LLaDA3.0-Live 支持实时全双工语音交互](https://arxiv.org/abs/2612.44721)
 - [12月30日 周三 晚间](2026/12-30-evening.md) · 4 条｜AI 2 · 硬件 1 · 社会 1  
   [AI 对生产率的影响尚缺乏明确证据](https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics)；[Nevis 免税飞地计划引发岛民反对](https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss)
 - [12月30日 周三](2026/12-30.md) · 15 条｜AI 4 · 软件 4 · 安全 2 · 金融 1 · 科学 1 · 时政 1 · 社会 1 · 其他 1  
