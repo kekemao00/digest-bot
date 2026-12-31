@@ -1,6 +1,11 @@
 # 每日简报归档
 
-每天推送后自动更新，共 89 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+每天推送后自动更新，共 90 天。点日期看当天完整版（含落选条目和原因）。逐条数据在 [items.jsonl](items.jsonl)，每行一条推送过的内容，可以下载后检索或统计。
+
+## 2027 年 1 月
+
+- [1月1日 周五](2027/01-01.md) · 15 条｜软件 4 · AI 3 · 金融 2 · 安全 2 · 时政 2 · 科学 1 · 其他 1  
+  [HaloPSA 漏洞被利用，可绕过认证重置管理员密码](https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306)；[特朗普提高加拿大汽车关税，或冲击北美汽车产业](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)；[光控聚合物囊泡可精准控制脑内药物释放](https://doi.org/10.1073/pnas.2622536124)
 
 ## 2026 年 12 月
 
