@@ -4,6 +4,8 @@
 
 ## 2026 年 12 月
 
+- [12月31日 周四 晚间](2026/12-31-evening.md) · 4 条｜AI 1 · 金融 1 · 软件 1 · 时政 1  
+  [特朗普签署法案，禁止中国汽车进入美国](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)；[中国制造业 PMI 连续第三个月收缩](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html)
 - [12月31日 周四](2026/12-31.md) · 15 条｜AI 5 · 软件 3 · 金融 2 · 安全 2 · 时政 2 · 硬件 1  
   [俄乌第二次 48 小时停火生效](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss)；[Trellix HX Console 漏洞已被实际利用](https://www.trellix.com/trust/information-security/security-advisory/)；[LLaDA3.0-Live 支持实时全双工语音交互](https://arxiv.org/abs/2612.44721)
 - [12月30日 周三 晚间](2026/12-30-evening.md) · 4 条｜AI 2 · 硬件 1 · 社会 1  
