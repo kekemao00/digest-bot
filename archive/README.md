@@ -4,6 +4,8 @@
 
 ## 2027 年 1 月
 
+- [1月1日 周五 晚间](2027/01-01-evening.md) · 4 条｜社会 2 · 科学 1 · 时政 1  
+  [克什米尔雪崩致逾 40 人死亡、数十人失踪](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)；[《科学》探讨 AI 审查论文如何区分失误与造假](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
 - [1月1日 周五](2027/01-01.md) · 15 条｜软件 4 · AI 3 · 金融 2 · 安全 2 · 时政 2 · 科学 1 · 其他 1  
   [HaloPSA 漏洞被利用，可绕过认证重置管理员密码](https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306)；[特朗普提高加拿大汽车关税，或冲击北美汽车产业](https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss)；[光控聚合物囊泡可精准控制脑内药物释放](https://doi.org/10.1073/pnas.2622536124)
 
