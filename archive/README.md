@@ -4,6 +4,8 @@
 
 ## 2027 年 1 月
 
+- [1月2日 周六 晚间](2027/01-02-evening.md) · 7 条｜时政 2 · AI 1 · 金融 1 · 软件 1 · 科学 1 · 社会 1  
+  [美以袭击伊朗，美方称投下“炸弹之母](https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss)；[伊朗遇袭前，预测市场 174 个新账户异常下注](https://www.petervijeh.com/projects/iran-strike)
 - [1月2日 周六](2027/01-02.md) · 15 条｜AI 5 · 软件 3 · 金融 2 · 安全 2 · 科学 1 · 时政 1 · 社会 1  
   [美军袭击古巴哈瓦那海军造船厂](https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss)；[River 开放 2.66 万亿参数基础模型权重](https://river.ai/river-1-base)；[Trellix HX 远程命令执行漏洞已遭利用](https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/)
 - [1月1日 周五 晚间](2027/01-01-evening.md) · 4 条｜社会 2 · 科学 1 · 时政 1  
